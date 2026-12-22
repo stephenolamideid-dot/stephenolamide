@@ -1,0 +1,648 @@
+{
+  "settings": {
+    "email": "stephenolamide.id@gmail.com",
+    "form_endpoint": "",
+    "hero_portrait": "https://media.base44.com/images/public/6aaa75d04f54c5cf115da112/90bb96d89_1e8b64f0-f09e-4ab4-b264-56fc75fca842_removalai_preview.png",
+    "about_photo": "https://media.base44.com/images/public/6aaa75d04f54c5cf115da112/90bb96d89_1e8b64f0-f09e-4ab4-b264-56fc75fca842_removalai_preview.png",
+    "whatsapp": "2349134094831"
+  },
+  "hero": {
+    "headline": "Would a stranger buy your book after one glance?",
+    "intro": "Find out what readers see first. I fix the pages, the cover and the Amazon listing that help them decide.",
+    "tagline": "Proofreading · Interior design · Publishing · Amazon"
+  },
+  "intro": {
+    "eyebrow": "The work after the manuscript",
+    "title_1": "A finished manuscript is an achievement.",
+    "title_2": "A finished book is a different kind of work.",
+    "body": [
+      "You wrote the book. What usually remains is the part readers never see: a careful pass for spelling, punctuation, and consistency; an interior set properly for print and for screens; files prepared to the specifications of your publishing platform; a listing that explains the book clearly enough to be found and understood.",
+      "Those stages are craft, just as writing is. I work on them so that nothing about how your book is presented undermines what you wrote, and so you have someone to talk through the decisions with."
+    ]
+  },
+  "services": [
+    {
+      "id": "proofreading",
+      "title": "Manuscript Proofreading",
+      "lede": "A careful final pass before readers meet your book.",
+      "what": "Proofreading is the last check of a finished, already-edited manuscript. I read the text closely for the small errors that interrupt a reader: spelling, grammar, punctuation, typos, and inconsistencies in names, facts, and formatting.",
+      "who": "Authors who have finished writing and revising, and want the manuscript checked for accuracy and consistency before it is designed or published.",
+      "problem": "A manuscript can be finished and still carry mistakes that readers notice straight away: a name spelled two ways, a missing quotation mark, a repeated word.",
+      "includes": [
+        "Book proofreading",
+        "Spelling and grammar checks",
+        "Punctuation corrections",
+        "Typographical error checks",
+        "Consistency checks",
+        "Final manuscript review"
+      ],
+      "receive": "Your manuscript returned with corrections applied and any queries flagged for your decision, plus a short note on what was corrected and what still needs your attention.",
+      "next": "Send your genre, word count and where you are in the process, and I will confirm the scope and timeline.",
+      "cta": "Discuss proofreading",
+      "href": "/services/proofreading",
+      "boundary": "Proofreading is not developmental or line editing. If your manuscript still needs structural work, that is a different service.",
+      "featured": false,
+      "simple": "We catch the small mistakes before your readers do.",
+      "story": "Think of washing a plate one last time before serving food on it. Your book is written. I read it closely and clean off the spelling, punctuation and typing mistakes.",
+      "steps": [
+        "You send your manuscript, usually a Word file.",
+        "I read it and correct the small mistakes.",
+        "Where I am not sure what you meant, I ask you.",
+        "You get the clean book back with notes."
+      ],
+      "example": "“Their going to the market” becomes “They’re going to the market.”",
+      "scene": [
+        "One small typo can steal the moment.",
+        "Imagine this",
+        "You have waited a year for this day. Your friend opens your book, smiles, and on page two reads “she past the door”. That is what she remembers to tell you.",
+        "A careful last read is there to catch it while you can still fix it, before readers ever see it."
+      ],
+      "cases": [
+        "devil-knows-your-name",
+        "final-guest"
+      ],
+      "faqs": [
+        {
+          "question": "Will you change my writing style?",
+          "answer": "No. I correct errors and ask you where the meaning is unclear."
+        },
+        {
+          "question": "Is this the same as editing?",
+          "answer": "No. It does not include developmental or line editing."
+        },
+        {
+          "question": "What should I send?",
+          "answer": "Your finished manuscript, its genre and word count."
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Book Interior Design & Formatting",
+      "lede": "Pages built to be read comfortably and look professional.",
+      "what": "Interior design and formatting for print and eBook.",
+      "who": "Authors preparing for print or eBook release, and authors with an existing book whose interior or cover no longer reflects its quality.",
+      "problem": "A well-written book can still look unfinished once it is laid out. Common causes are cramped margins, chapter openings that do not match, misplaced page numbers, or an eBook that reflows badly on a phone.",
+      "includes": [
+        "Print book formatting",
+        "eBook formatting",
+        "Book interior design and layout",
+        "Chapter and section styling",
+        "Page numbering",
+        "Margins and spacing",
+        "Front matter and back matter formatting"
+      ],
+      "receive": "Print and eBook interior files.",
+      "next": "Share your trim size, word count, and platform, and I will set out what the interior and cover work involves.",
+      "cta": "Discuss interior design",
+      "href": "/services/design",
+      "boundary": "",
+      "featured": false,
+      "simple": "We turn your typed pages into a real book.",
+      "story": "A Word file is like cloth. A designed book is the finished shirt, cut to size.",
+      "steps": [
+        "You send your text and tell me the book size you want.",
+        "I show you sample pages.",
+        "You say what to change.",
+        "You get files ready to print and to read on phones."
+      ],
+      "example": "A long page of plain typing becomes chapters with titles, neat margins and page numbers.",
+      "scene": [
+        "From a plain Word file to a real thriller paperback.",
+        "A real project: The Death Collector",
+        "John Wheatley’s book came in as a Word file on Letter-size pages, with no title page, contents or page numbers.",
+        "It left as a 5.5 × 8.5 in interior with title and contents pages, designed chapter openers and a print-ready PDF."
+      ],
+      "cases": [
+        "death-collector",
+        "thrive",
+        "devil-knows-your-name",
+        "final-guest"
+      ],
+      "faqs": [
+        {
+          "question": "Which book sizes can you format?",
+          "answer": "Tell me your trim size. Common ones are 5 × 8, 5.5 × 8.5 and 6 × 9 inches."
+        },
+        {
+          "question": "Do I get an eBook too?",
+          "answer": "Yes, if we include it in the agreed scope."
+        },
+        {
+          "question": "Can I ask for changes?",
+          "answer": "Yes. You review the work and can ask for reasonable adjustments."
+        }
+      ]
+    },
+    {
+      "id": "cover",
+      "title": "Book Cover Design",
+      "lede": "The first thing a reader sees.",
+      "what": "Front, spine and back cover design for eBook and print.",
+      "who": "Authors who need a new cover or a better one.",
+      "problem": "A weak cover gets passed over.",
+      "includes": [
+        "eBook front cover",
+        "Paperback front, spine and back",
+        "Sized to your trim and page count",
+        "Checked at small thumbnail size"
+      ],
+      "receive": "Cover files ready to upload.",
+      "next": "Send your title, genre and trim size.",
+      "cta": "Discuss your cover",
+      "href": "/services/cover",
+      "boundary": "",
+      "featured": false,
+      "simple": "A cover that makes readers stop and look.",
+      "story": "Your cover is your book’s face. It should tell a reader the kind of story inside.",
+      "example": "",
+      "steps": [
+        "Tell me your title, genre and readers.",
+        "I design the cover.",
+        "You ask for changes.",
+        "You get the files."
+      ],
+      "scene": [
+        "Readers look before they read.",
+        "Imagine this",
+        "A reader scrolls past a row of small covers. One has a clear title and a picture that says “thriller”. That is the one she taps.",
+        "Your cover gets that one quick look. Let’s make it count."
+      ],
+      "faqs": [
+        {
+          "question": "What do you need from me?",
+          "answer": "Your title, author name, genre, trim size, page count and any ideas you have."
+        },
+        {
+          "question": "Will it work for paperback and eBook?",
+          "answer": "Yes, when both are in the agreed scope."
+        },
+        {
+          "question": "When is the spine width decided?",
+          "answer": "After the interior is final, because page count sets the spine."
+        }
+      ]
+    },
+    {
+      "id": "publishing",
+      "title": "Publishing & Production Support",
+      "lede": "Preparing your files for the platforms you are publishing on.",
+      "what": "Publishing support is the practical work of getting a finished book technically ready for release: correct trim size, print-ready files, specification checks, and the details each platform expects.",
+      "who": "Self-publishing authors, first-time authors preparing their first release, and authors moving an existing book to a new platform.",
+      "problem": "Platforms can reject a file or print it badly for technical reasons, such as the wrong bleed, an interior built to the wrong trim size, or an eBook that fails conversion. The problem often only shows at upload.",
+      "includes": [
+        "Publication preparation",
+        "Amazon KDP publishing assistance",
+        "IngramSpark publishing assistance",
+        "Trim-size setup",
+        "Print-ready PDF preparation",
+        "eBook preparation",
+        "Publishing specification checks",
+        "Final production checks"
+      ],
+      "receive": "Print-ready and eBook files prepared to the specifications of your platform, with the setup checks completed before you upload.",
+      "next": "Tell me which platform you are publishing on and your intended trim size, and I will explain what preparation your files need.",
+      "cta": "Discuss publishing support",
+      "href": "/services/publishing",
+      "boundary": "I prepare and check files for the platforms you choose. Publishing accounts, pricing decisions, and platform approvals remain yours.",
+      "featured": false,
+      "simple": "We get your files ready so the printer accepts them.",
+      "story": "Posting a parcel is easy when the box and label are right. Amazon KDP and IngramSpark also have rules. I make your files follow them before you upload.",
+      "steps": [
+        "You tell me where you want to publish.",
+        "I check the page size, edges and fonts.",
+        "I fix what would be rejected.",
+        "You upload from your own account, with my help."
+      ],
+      "example": "If a picture must reach the page edge, I add the extra space the printer trims off. This is called bleed.",
+      "scene": [
+        "You press upload. The file is rejected.",
+        "Imagine this",
+        "Your launch date is set and friends are waiting. You upload your book and a warning appears: the pictures and margins do not fit the page.",
+        "I check the size, margins, bleed and fonts before you upload, so problems are found while there is time to fix them."
+      ],
+      "cases": [
+        "death-collector",
+        "devil-knows-your-name",
+        "final-guest"
+      ],
+      "faqs": [
+        {
+          "question": "Who owns the publishing account?",
+          "answer": "You do. Your account and pricing decisions remain yours."
+        },
+        {
+          "question": "Do you guarantee approval?",
+          "answer": "No. I check your files against platform specifications, but the platform decides."
+        },
+        {
+          "question": "KDP or IngramSpark?",
+          "answer": "I prepare files for either or both."
+        }
+      ]
+    },
+    {
+      "id": "amazon",
+      "title": "Amazon Book Listing Optimization",
+      "lede": "Making the book page explain the book properly.",
+      "what": "Listing optimization is a close review of how your book appears on Amazon: the keywords behind it, the categories it sits in, the description readers read, the author page, and the way the book is positioned.",
+      "who": "Published authors whose book is live but not being found, understood, or bought at the rate its quality deserves.",
+      "problem": "A listing can be live and still be weak: thin keywords, loose categories, a description that lists features instead of explaining the book, or no A+ Content where it would help.",
+      "includes": [
+        "Amazon keyword research",
+        "Category research",
+        "Book description optimization",
+        "Listing structure and presentation",
+        "Author-page optimization",
+        "A+ Content",
+        "Book positioning",
+        "Discoverability improvements"
+      ],
+      "receive": "A diagnostic audit of the elements above, explained in plain language, followed by agreed implementation work if you choose to proceed.",
+      "next": "Request a listing audit with your book link, and I will review the listing and set out what I found.",
+      "cta": "Explore Amazon optimization",
+      "href": "/amazon-optimization",
+      "boundary": "",
+      "featured": true
+    }
+  ],
+  "problems": [
+    {
+      "title": "Errors that survived revision",
+      "body": "A completed manuscript can still carry spelling, punctuation, and consistency errors that a reader notices within pages."
+    },
+    {
+      "title": "An interior that looks untidy",
+      "body": "Page structure, margins, and chapter openings decide whether a book looks professionally made or assembled at home."
+    },
+    {
+      "title": "Readability lost in layout",
+      "body": "Type size, line length, and spacing affect how comfortable the book is to hold and read, not just how it looks."
+    },
+    {
+      "title": "Print specifications that fail",
+      "body": "Incorrect trim, bleed, or margins create production problems that only surface when the file reaches the platform."
+    },
+    {
+      "title": "An eBook that misbehaves",
+      "body": "A file that reads well in print can reflow badly on a phone, break chapter breaks, or lose its formatting entirely."
+    },
+    {
+      "title": "A listing that undersells the book",
+      "body": "A weak Amazon page can leave readers unsure what the book offers, even when the book itself is strong."
+    },
+    {
+      "title": "Thin metadata and loose positioning",
+      "body": "Incomplete keywords, categories, and description limit how many of the right readers ever see the book."
+    }
+  ],
+  "process": [
+    {
+      "title": "Share your book or project",
+      "text": "Send the manuscript, the existing files, or simply the book link. A few details about genre, stage, and timing are enough to begin."
+    },
+    {
+      "title": "Discuss the scope",
+      "text": "We agree on exactly what will be done, what you will receive, and when. If something outside my services is needed, I will say so before any work starts."
+    },
+    {
+      "title": "Complete the agreed work",
+      "text": "The proofreading, design, preparation, or optimization work is carried out to the agreed scope, with questions raised as they come up rather than at the end."
+    },
+    {
+      "title": "Review and finalize",
+      "text": "You review the work, request any reasonable adjustments, and receive the final files ready for your chosen publishing platform."
+    }
+  ],
+  "amazon": {
+    "title": "A better Amazon book listing starts with understanding what is holding it back.",
+    "intro": "Your Amazon book page plays an important role in how readers discover and evaluate your book. I help authors examine and improve the key elements of their listings so the book is presented more clearly and positioned more effectively.",
+    "feature": {
+      "title": "Your book is published. Is its Amazon listing working as hard as it should?",
+      "body": "For most readers, the Amazon page is the book: it is where they decide whether the book is relevant to them and worth their time. Optimization looks at how that page currently reads and whether the elements behind it are doing their job.",
+      "note": "The aim is relevance, clarity, and discoverability. No ranking, review count, or sales figure can be promised from listing work alone.",
+      "list": [
+        "Keywords",
+        "Categories",
+        "Book description",
+        "Listing presentation",
+        "Author page",
+        "A+ Content",
+        "Book positioning"
+      ]
+    },
+    "signs": [
+      "Relevant search terms are missing or thin.",
+      "Categories are poorly aligned with the book.",
+      "The description does not communicate the book’s value.",
+      "The author page is incomplete or inconsistent.",
+      "A+ Content is missing or underused where appropriate.",
+      "The listing does not communicate the book’s positioning clearly."
+    ],
+    "examine": [
+      {
+        "title": "Keywords",
+        "body": "Keyword relevance and the opportunities to align the listing with the terms potential readers actually search for. This is a review of what the book is competing for, not a list of guesses."
+      },
+      {
+        "title": "Categories",
+        "body": "Whether the selected categories represent the book and its intended audience appropriately, and where a different placement would put it in front of more relevant readers."
+      },
+      {
+        "title": "Book Description",
+        "body": "Clarity, structure, relevance, readability, and whether the description communicates what the book offers and why a reader should consider it."
+      },
+      {
+        "title": "A+ Content",
+        "body": "Whether A+ Content is available for the book and whether it is being used effectively to support the presentation rather than simply filling space."
+      },
+      {
+        "title": "Author Page",
+        "body": "The author’s Amazon presence, profile completeness, and consistency with the book itself."
+      },
+      {
+        "title": "Book Positioning",
+        "body": "How clearly the book communicates its subject, audience, genre, and value. Every other element of the listing depends on this."
+      }
+    ],
+    "audit_steps": [
+      {
+        "title": "Diagnostic audit",
+        "text": "I examine the relevant elements of the listing and identify the areas that may need improvement. The audit is a review: it identifies issues and opportunities, and changes nothing on your listing."
+      },
+      {
+        "title": "Findings",
+        "text": "You receive a clear explanation of what the review found: which elements are working, which are holding the listing back, and what could reasonably be changed."
+      },
+      {
+        "title": "Optimization work",
+        "text": "If you decide to proceed, we discuss the appropriate implementation work and agree on the scope before anything is changed on your listing."
+      }
+    ],
+    "implementation": [
+      {
+        "title": "Keyword research and selection",
+        "body": "Research into the terms readers use for books like yours, and a considered selection to work with rather than a bulk list."
+      },
+      {
+        "title": "Category research",
+        "body": "Reviewing category placement and identifying alternatives that better represent the book and its audience."
+      },
+      {
+        "title": "Book description optimization",
+        "body": "Restructuring and rewriting the description so it explains the book clearly and reads well on desktop and mobile."
+      },
+      {
+        "title": "Listing presentation",
+        "body": "Improving how the page as a whole presents the book: ordering, emphasis, and consistency between the elements."
+      },
+      {
+        "title": "Author-page improvements",
+        "body": "Completing and aligning the author profile so it supports the book instead of trailing behind it."
+      },
+      {
+        "title": "A+ Content support",
+        "body": "Planning and preparing A+ Content where it is available and where it would genuinely help the book."
+      },
+      {
+        "title": "Positioning and discoverability",
+        "body": "Clarifying who the book is for and what it promises, so the listing appeals to the right reader rather than everyone."
+      }
+    ],
+    "audit_covers": [
+      "A review of your current Amazon listing as readers see it.",
+      "An assessment of keywords and category placement.",
+      "A reading of your description for clarity and appeal.",
+      "Notes on your author page and A+ Content where available."
+    ],
+    "scene": [
+      "A good book on a quiet page.",
+      "Imagine this",
+      "A reader searches for a book like yours. Your page appears, but the description is one long block and does not say who the book is for. She clicks the next one.",
+      "I check your keywords, categories and description, so the right reader can see quickly that this book is for her."
+    ],
+    "faqs": [
+      {
+        "question": "Will my book sell more?",
+        "answer": "No one can promise that. The work makes your page clearer and easier to judge."
+      },
+      {
+        "question": "Do you change my listing during the audit?",
+        "answer": "No. The audit only reviews it."
+      },
+      {
+        "question": "What do you need from me?",
+        "answer": "Your Amazon link or ASIN."
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "death-collector",
+      "title": "The Death Collector",
+      "author": "John Wheatley",
+      "bg": "#16294a",
+      "description": "A rough Letter-size Word file rebuilt as a 5.5 × 8.5 in thriller interior, with a stacked title page, contents and one chapter opener used seven times.",
+      "specs": "Interior formatting · 5.5 × 8.5 in · 35 pages · Amazon KDP",
+      "highlights": [
+        "Title, copyright and contents pages",
+        "Chapter opener system",
+        "Mirrored margins and running footers",
+        "Print PDF with fonts embedded"
+      ],
+      "tilt": -3,
+      "hero_image": "/assets/hero-death-collector.webp",
+      "cover_image": "/assets/hero-death-collector.webp",
+      "case_study_pdf": "/assets/cases/death-collector.pdf",
+      "case_study_pages": 7,
+      "published": true,
+      "ratio": 0.647,
+      "spine": "#ece7dc",
+      "trim": "5.5 × 8.5 in",
+      "meta": "35 pages · Paperback · Amazon KDP"
+    },
+    {
+      "id": "thrive",
+      "title": "THRIVE · Book 1: This Is Me",
+      "author": "K.J Clarke",
+      "bg": "#1f2352",
+      "description": "Rough AI-generated pages rebuilt from scratch in InDesign as a 28-page, 9 × 12 in multisensory workbook for children, built for binding.",
+      "specs": "Interior layout · 9 × 12 in · 28 pages · Print workbook",
+      "highlights": [
+        "All 28 pages rebuilt in InDesign",
+        "Clean margins for binding",
+        "About 165 ppi, up from about 121",
+        "One colour-coded page system"
+      ],
+      "tilt": 3,
+      "hero_image": "/assets/hero-thrive.webp",
+      "cover_image": "/assets/hero-thrive.webp",
+      "case_study_pdf": "/assets/cases/thrive.pdf",
+      "case_study_pages": 7,
+      "published": true,
+      "ratio": 0.75,
+      "spine": "#a31a22",
+      "trim": "9 × 12 in",
+      "meta": "28 pages · Print workbook"
+    },
+    {
+      "id": "devil-knows-your-name",
+      "title": "The Devil Knows Your Name",
+      "author": "Barbara Hollis",
+      "bg": "#0f2e3b",
+      "description": "Proofreading plus a full interior: from a 33-page Letter draft to an 89-page, 5 × 8 in book for KDP and IngramSpark, with an eBook edition.",
+      "specs": "Proofreading + formatting · 5 × 8 in · 89 pages · Paperback + eBook",
+      "highlights": [
+        "Proofread manuscript",
+        "Garamond interior, Dubai Medium headings",
+        "Print files for KDP and IngramSpark",
+        "eBook version"
+      ],
+      "tilt": -2,
+      "hero_image": "/assets/hero-devil-knows-your-name.webp",
+      "cover_image": "/assets/hero-devil-knows-your-name.webp",
+      "case_study_pdf": "/assets/cases/devil-knows-your-name.pdf",
+      "case_study_pages": 7,
+      "published": true,
+      "ratio": 0.625,
+      "spine": "#ece7dc",
+      "trim": "5 × 8 in",
+      "meta": "89 pages · Paperback + eBook"
+    },
+    {
+      "id": "final-guest",
+      "title": "The Final Guest",
+      "author": "Robert Rogers",
+      "bg": "#2a2040",
+      "description": "Proofreading plus a 100-page, 5.63 × 8.75 in interior set with bleed so ink-splash chapter openers run cleanly off the edge.",
+      "specs": "Proofreading + formatting · 5.63 × 8.75 in · 100 pages · Paperback + eBook",
+      "highlights": [
+        "Proofread manuscript",
+        "Bleed built in for the ink art",
+        "Three-font heading system",
+        "Print files for KDP and IngramSpark"
+      ],
+      "tilt": 2,
+      "hero_image": "/assets/hero-final-guest.webp",
+      "cover_image": "/assets/hero-final-guest.webp",
+      "case_study_pdf": "/assets/cases/final-guest.pdf",
+      "case_study_pages": 7,
+      "published": true,
+      "ratio": 0.643,
+      "spine": "#ece7dc",
+      "trim": "5.63 × 8.75 in",
+      "meta": "100 pages · Paperback + eBook"
+    }
+  ],
+  "about": {
+    "teaser": [
+      "I am Stephen Olamide, an Author Growth Partner. My work is practical: improving the accuracy of a manuscript, designing an interior that reads well in print and on screen, preparing files for the publishing platform you have chosen, and making sure the book is presented clearly once it is live.",
+      "I work with self-published and first-time authors, established authors revisiting an existing book, and coaches, speakers, pastors, educators, and professionals publishing nonfiction."
+    ],
+    "paragraphs": [
+      "Writing a book is an achievement. Publishing one well is a different kind of work, and most authors meet it once, on their own, without a clear sense of what still needs doing.",
+      "My work sits at that point. I proofread manuscripts for the errors that survive revision, design print and eBook interiors, prepare files for Amazon KDP and IngramSpark, and review Amazon listings with a reader’s eye.",
+      "I work across formats and genres, including memoir, faith, business, self-development, fiction and workbooks. The standard is the same in each: the book should read cleanly, look professionally made, and be easy to find and understand.",
+      "What I will not do is sell work a book does not need. If the manuscript is not ready for proofreading, or the listing is already doing its job, I would rather tell you that than take the project."
+    ],
+    "audiences": [
+      "Self-published authors releasing their first or next book",
+      "First-time authors preparing to publish",
+      "Established authors improving an existing book",
+      "Coaches and consultants who have written a book",
+      "Motivational and inspirational speakers",
+      "Pastors and faith-based authors",
+      "Educators and professionals publishing nonfiction",
+      "Authors whose book is live but under-presented"
+    ],
+    "principles": [
+      {
+        "title": "Clear scope",
+        "body": "Work is agreed in writing before it starts: what is included, what is not, and what you will receive at the end."
+      },
+      {
+        "title": "Careful work",
+        "body": "A book is read closely, page by page. Design decisions are made for the reader’s comfort rather than decoration."
+      },
+      {
+        "title": "Honest limits",
+        "body": "If something is outside my services, or if a book does not need the work being considered, I will say so."
+      }
+    ]
+  },
+  "contact": {
+    "steps": [
+      {
+        "title": "You send the details",
+        "body": "The form asks for the parts that matter: the book, the stage it is at, and the services you are considering."
+      },
+      {
+        "title": "I reply with a clear view",
+        "body": "What the work involves, what you would receive, and what it would cost. If you do not need the work, I will say so."
+      },
+      {
+        "title": "We agree the scope",
+        "body": "Nothing starts until the scope and timeline are agreed, so there are no surprises partway through."
+      }
+    ],
+    "services": [
+      "Manuscript proofreading",
+      "Print book formatting",
+      "eBook formatting",
+      "Book interior design",
+      "Book cover design",
+      "Publication preparation (KDP / IngramSpark)",
+      "Amazon listing optimization",
+      "Amazon A+ Content",
+      "Not sure yet"
+    ],
+    "formats": [
+      "Paperback",
+      "Hardcover",
+      "eBook only",
+      "Paperback + eBook",
+      "Not sure yet"
+    ],
+    "platforms": [
+      "Amazon KDP",
+      "IngramSpark",
+      "Both",
+      "Other / not sure"
+    ],
+    "trim_sizes": [
+      "5 × 8 in",
+      "5.25 × 8 in",
+      "5.5 × 8.5 in",
+      "6 × 9 in",
+      "Not sure yet"
+    ]
+  },
+  "testimonials": [],
+  "faqs": [
+    {
+      "question": "How do I start?",
+      "answer": "Send a message with your book title, genre and where you are now."
+    },
+    {
+      "question": "How much will it cost?",
+      "answer": "It depends on the book and the work needed. You get a quote before anything starts."
+    },
+    {
+      "question": "Do I keep my rights and royalties?",
+      "answer": "Yes. Your book and your publishing accounts remain yours."
+    },
+    {
+      "question": "Can I choose only one service?",
+      "answer": "Yes. Take only what your book needs."
+    },
+    {
+      "question": "Is my manuscript kept private?",
+      "answer": "Yes. It is treated as confidential."
+    },
+    {
+      "question": "Can you guarantee sales?",
+      "answer": "No. Good preparation helps readers judge your book, but it cannot promise sales."
+    }
+  ],
+  "covers": []
+}
