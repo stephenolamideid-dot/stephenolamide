@@ -1,0 +1,144 @@
+{
+  "posts": [
+    {
+      "title": "Editing or proofreading: which does your book need?",
+      "date": "2026-12-23",
+      "service": "proofreading",
+      "summary": "Editing changes how your book works. Proofreading catches what is left when the writing is finished.",
+      "body": "Editing changes how your book works. Proofreading catches what is left when the writing is finished.\n## Choose editing if\n- Chapters feel out of order.\n- Sentences are still changing.\n## Choose proofreading if\n- You have finished revising.\n- You want spelling, punctuation and typing errors removed.\nProofread last. Every big change after it can bring new mistakes."
+    },
+    {
+      "title": "How do I format a book for Amazon KDP?",
+      "date": "2026-12-24",
+      "service": "formatting",
+      "summary": "Start with the trim size, the finished size of your printed book.",
+      "body": "Start with the trim size, the finished size of your printed book.\n## Then set\n- Mirrored margins with room for the binding.\n- Chapter headings using styles, not manual spacing.\n- Page numbers that start where your story starts.\nExport a PDF with fonts embedded, then check it in KDP’s previewer. The eBook needs its own file because its text moves to fit the screen."
+    },
+    {
+      "title": "What makes a book interior look professional?",
+      "date": "2026-12-25",
+      "service": "design",
+      "summary": "Readers notice an interior most when it is wrong.",
+      "body": "Readers notice an interior most when it is wrong.\n## Look for\n- One clear body font at a comfortable size.\n- The same chapter opening every time.\n- Even spacing and no lonely single lines.\n- A contents page that matches the real page numbers.\nPrint a few pages at actual size before you approve them."
+    },
+    {
+      "title": "What should a book cover do?",
+      "date": "2026-12-26",
+      "service": "cover",
+      "summary": "A cover has one job first: tell the right reader what kind of book this is.",
+      "body": "A cover has one job first: tell the right reader what kind of book this is.\n## Check yours\n- Can you read the title at thumbnail size?\n- Does it look like it belongs in its genre?\n- Is there one main image, not five?\nFor paperback you also need a spine and back cover. Spine width depends on your final page count."
+    },
+    {
+      "title": "How do I design a workbook people actually use?",
+      "date": "2026-12-27",
+      "service": "workbook",
+      "summary": "A workbook is written in, so space matters as much as words.",
+      "body": "A workbook is written in, so space matters as much as words.\n## Plan for\n- Writing lines wide enough for real handwriting.\n- The same layout for the same kind of activity.\n- Inside margins that keep writing out of the binding.\nAsk one person to complete a page before you publish."
+    },
+    {
+      "title": "What does an illustrator need for a children’s book?",
+      "date": "2026-12-28",
+      "service": "illustration",
+      "summary": "Good pictures start with a clear brief.",
+      "body": "Good pictures start with a clear brief.\n## Send\n- The finished story, split by page.\n- The child’s age group.\n- A description of each main character.\n- Pictures showing a style you like.\nAgree the characters before the full pages, so they look the same from start to end."
+    },
+    {
+      "title": "Why was my KDP paperback file rejected?",
+      "date": "2026-12-29",
+      "service": "publishing",
+      "summary": "Most problems are about page setup.",
+      "body": "Most problems are about page setup.\n## Common causes\n- Pictures touching the edge without bleed, the extra 0.125 inch that gets trimmed.\n- Text too close to the edge or binding.\n- Page size that does not match the trim size you chose.\n- A cover spine sized for the wrong page count.\nFix the file, upload again and check the previewer."
+    },
+    {
+      "title": "How do I choose Amazon keywords for my book?",
+      "date": "2026-12-30",
+      "service": "amazon",
+      "summary": "Think like a reader who has not heard of your book.",
+      "body": "Think like a reader who has not heard of your book.\n## Try\n- Phrases about the problem, setting or kind of story.\n- Words readers type, which you can see in Amazon’s search suggestions.\n- Filling the keyword boxes without repeating your title.\nNever use other authors’ names or claims such as bestseller."
+    },
+    {
+      "title": "How should I prepare my book for proofreading?",
+      "date": "2026-12-31",
+      "service": "proofreading",
+      "summary": "Finish your own changes first.",
+      "body": "Finish your own changes first.\n## Before you send it\n- Put all chapters in one file.\n- Settle the spelling of names and places.\n- Tell the proofreader if you use British or American English.\nA clean file lets the proofreader focus on the small errors that hide."
+    },
+    {
+      "title": "What is a trim size and which should I choose?",
+      "date": "2027-01-01",
+      "service": "formatting",
+      "summary": "Trim size is the finished width and height of a printed book.",
+      "body": "Trim size is the finished width and height of a printed book.\n## Common choices\n- 5 × 8 or 5.5 × 8.5 inches for many novels.\n- 6 × 9 inches for much nonfiction.\n- Larger sizes for workbooks.\nLook at printed books like yours, and choose before the interior and cover are designed."
+    },
+    {
+      "title": "Why does my eBook look different on every phone?",
+      "date": "2027-01-02",
+      "service": "formatting",
+      "summary": "Most eBooks are reflowable, so text moves to fit the screen and the reader’s settings.",
+      "body": "Most eBooks are reflowable, so text moves to fit the screen and the reader’s settings.\n## To keep it tidy\n- Use heading styles for chapters.\n- Do not space text with repeated Enter or Tab.\n- Add a clickable contents list.\nPreview it on more than one screen size."
+    },
+    {
+      "title": "What goes in the front of a book?",
+      "date": "2027-01-03",
+      "service": "design",
+      "summary": "Front matter helps a reader settle in.",
+      "body": "Front matter helps a reader settle in.\n## Usually included\n- Title page.\n- Copyright page.\n- Dedication, if you want one.\n- Contents, where useful.\nKeep it short so the reader reaches your first chapter quickly."
+    },
+    {
+      "title": "What should I write on my back cover?",
+      "date": "2027-01-04",
+      "service": "cover",
+      "summary": "The back cover helps a reader decide.",
+      "body": "The back cover helps a reader decide.\n## Include\n- One opening line that catches attention.\n- A short description of the problem or story.\n- What the reader will get.\n- A brief author note.\nLeave space for the barcode, and only print real reviews."
+    },
+    {
+      "title": "How is the spine width of a book worked out?",
+      "date": "2027-01-05",
+      "service": "cover",
+      "summary": "Spine width depends on page count and paper type. Cream paper is thicker than white.",
+      "body": "Spine width depends on page count and paper type. Cream paper is thicker than white.\n## So\n- Finish the interior first.\n- Note the final page count.\n- Use the printer’s cover template.\nIf pages are added later, the cover must be resized."
+    },
+    {
+      "title": "Can I publish a journal or planner on KDP?",
+      "date": "2027-01-06",
+      "service": "workbook",
+      "summary": "Yes, KDP accepts journals and planners that follow its content rules.",
+      "body": "Yes, KDP accepts journals and planners that follow its content rules.\n## Plan\n- One clear purpose.\n- Pages that are comfortable to write on.\n- A cover that says who it is for.\nPrint a proof copy and write in it before you release it."
+    },
+    {
+      "title": "How do I keep a character looking the same?",
+      "date": "2027-01-07",
+      "service": "illustration",
+      "summary": "Children notice when a character changes.",
+      "body": "Children notice when a character changes.\n## Make a character sheet\n- Front and side views.\n- Main colours.\n- Clothes and special features.\n- A few expressions.\nAgree this sheet before the story pages are drawn."
+    },
+    {
+      "title": "Do I need an ISBN for my book?",
+      "date": "2027-01-08",
+      "service": "publishing",
+      "summary": "It depends on the format and where you publish.",
+      "body": "It depends on the format and where you publish.\n## On Amazon KDP\n- eBooks do not need an ISBN.\n- Paperbacks need one, and KDP offers a free one.\nThe free KDP ISBN is for use on KDP only. Get your own if you want one you control."
+    },
+    {
+      "title": "What is the difference between KDP and IngramSpark?",
+      "date": "2027-01-09",
+      "service": "publishing",
+      "summary": "Both print books when they are ordered.",
+      "body": "Both print books when they are ordered.\n## In simple terms\n- KDP is Amazon’s own publishing service.\n- IngramSpark distributes to many bookshops and libraries.\nAuthors may use both. Read the current terms and ISBN rules of each before you upload."
+    },
+    {
+      "title": "How do I write an Amazon book description?",
+      "date": "2027-01-10",
+      "service": "amazon",
+      "summary": "Write for a reader who is deciding quickly.",
+      "body": "Write for a reader who is deciding quickly.\n## A simple shape\n- An opening line about the problem or story.\n- A few short paragraphs.\n- What the reader will gain or feel.\n- A clear closing invitation.\nAvoid one long block of text."
+    },
+    {
+      "title": "How do Amazon book categories work?",
+      "date": "2027-01-11",
+      "service": "amazon",
+      "summary": "Categories are the shelves your book sits on.",
+      "body": "Categories are the shelves your book sits on.\n## Choose\n- Shelves that truly match the book.\n- Ones where similar books appear.\nLook at comparable titles and check KDP’s current limit on how many you can pick. A wrong shelf brings the wrong readers."
+    }
+  ]
+}

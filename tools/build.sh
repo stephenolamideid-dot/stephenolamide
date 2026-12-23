@@ -10,5 +10,6 @@ src=open('../src/index.src.html',encoding='utf-8').read()
 import json
 data=json.dumps(json.load(open('../content/site.json',encoding='utf-8')),ensure_ascii=False).replace('</','<\\/')
 open('../index.html','w',encoding='utf-8').write(src.replace('/*INLINE_CSS*/',css).replace('/*SITE_DATA*/',data))
+exec(open('blog.py').read())
 print('built index.html', round(len(src)/1024+len(css)/1024),'KB')
 PY

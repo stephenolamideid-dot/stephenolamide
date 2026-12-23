@@ -130,3 +130,8 @@ body.home.down #hbar{background-color:#2A0D11}
 .orbit img{object-fit:contain;background:#F5EFE4}
 .stage{height:calc(var(--w) * 1.12)}
 .orbit img{aspect-ratio:4/3}
+
+#cb{position:fixed;left:16px;bottom:20px;z-index:60;background:#4A161C;color:#F5EFE4;border:1px solid #C67B4E;border-radius:99px;padding:12px 18px;font-weight:600}
+#cp{position:fixed;left:16px;bottom:76px;z-index:60;width:min(340px,calc(100vw - 32px));background:#fff;color:#231C1A;border-radius:16px;padding:16px;box-shadow:0 30px 60px -20px #0008}
+#cp[hidden]{display:none}#cl{height:240px;overflow:auto;margin:8px 0;font-size:.9rem}#cl p{margin:8px 0;white-space:pre-wrap}#cl .me{background:#F5EFE4;border-radius:10px;padding:8px}
+#cp .row{display:flex;gap:6px}#ci{flex:1;min-width:0;border:1px solid #ccc;border-radius:8px;padding:8px}#cs{background:#4A161C;color:#fff;border-radius:8px;padding:0 14px}#cp a{display:block;margin-top:8px;font-size:.85rem;text-decoration:underline}

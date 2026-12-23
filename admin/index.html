@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Site editor</title>
+<style>body{font:15px/1.5 system-ui;max-width:860px;margin:auto;padding:20px}input,textarea{width:100%;box-sizing:border-box;padding:8px;margin:2px 0 8px;font:inherit}button{padding:8px 14px;margin:4px 4px 4px 0;cursor:pointer}details{border:1px solid #ccc;border-radius:8px;padding:8px 12px;margin:8px 0}summary{cursor:pointer;font-weight:600;text-transform:capitalize}label{text-transform:capitalize}</style></head><body>
+<h1>Site editor</h1>
+<input id="repo" placeholder="GitHub repository, e.g. yourname/author-site"><input id="tok" type="password" placeholder="GitHub fine-grained token (Contents: read and write)">
+<button id="load">Open</button> <select id="file"><option value="content/site.json">Website content</option><option value="content/posts.json">Blog posts</option></select> <button id="save">Save and publish</button><p id="msg" role="status"></p><div id="form"></div>
+<script>
+const $=id=>document.getElementById(id);let data,sha,path;
+$('repo').value=sessionStorage.repo||'';$('tok').value=sessionStorage.tok||'';
+const gh=async(p,o={})=>{const r=await fetch(`https://api.github.com/repos/${$('repo').value.trim()}/contents/${p}`,{...o,cache:'no-store',headers:{Authorization:'Bearer '+$('tok').value.trim(),Accept:'application/vnd.github+json'}});const j=await r.json();if(!r.ok)throw Error(j.message);return j};
+const b64=u=>{let s='';u.forEach(c=>s+=String.fromCharCode(c));return btoa(s)};
+const el=(t,x)=>Object.assign(document.createElement(t),x||{});
+const blank=v=>Array.isArray(v)?[]:v&&typeof v==='object'?Object.fromEntries(Object.entries(v).map(([k,x])=>[k,blank(x)])):typeof v==='boolean'?true:typeof v==='number'?0:'';
+const shape={testimonials:{quote:'',name:''},covers:{},gallery:{image:'',title:'',services:['cover']}};
+function field(o,k,name){const v=o[k];
+ if(v&&typeof v==='object'){const d=el('details');d.append(el('summary',{textContent:name}));
+  const draw=()=>{d.querySelectorAll(':scope>:not(summary)').forEach(n=>n.remove());
+   Object.keys(v).forEach(i=>{const label=Array.isArray(v)?(v[i]&&(v[i].title||v[i].name||v[i].question))||`Item ${+i+1}`:i;d.append(field(v,i,String(label)));
+    if(Array.isArray(v))d.append(el('button',{textContent:'Remove this item',onclick:()=>{if(confirm('Remove?')){v.splice(i,1);draw()}}}))});
+   if(Array.isArray(v))d.append(el('button',{textContent:'+ Add item',onclick:()=>{v.push(v.length?blank(v[v.length-1]):shape[k]?structuredClone(shape[k]):'');draw()}}))};
+  draw();return d}
+ const w=el('div');w.append(el('label',{textContent:name}));
+ const long=typeof v==='string'&&(v.length>70||k==='body');
+ const i=el(long?'textarea':'input');if(long)i.rows=k==='body'?14:3;
+ if(typeof v==='boolean'){i.type='checkbox';i.checked=v;i.style.width='auto';i.onchange=()=>o[k]=i.checked}else{i.value=v??'';i.oninput=()=>o[k]=typeof v==='number'?+i.value:i.value}
+ w.append(i);
+ if(/image|logo|photo|portrait/.test(k)){const up=el('input',{type:'file',accept:'image/*'});up.onchange=async()=>{const f=up.files[0];if(!f)return;const p=`assets/uploads/${Date.now()}-${f.name.replace(/[^\w.]+/g,'-')}`;try{$('msg').textContent='Uploading…';await gh(p,{method:'PUT',body:JSON.stringify({message:'Upload image',content:b64(new Uint8Array(await f.arrayBuffer()))})});o[k]=i.value='/'+p;$('msg').textContent='Uploaded. Now press Save.'}catch(e){$('msg').textContent=e.message}};w.append(up)}
+ return w}
+$('load').onclick=async()=>{try{path=$('file').value;const j=await gh(path);sha=j.sha;data=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,'')),c=>c.charCodeAt(0))));sessionStorage.repo=$('repo').value;sessionStorage.tok=$('tok').value;$('form').replaceChildren(...Object.keys(data).map(k=>field(data,k,k)));$('msg').textContent='Opened. Edit, then Save.'}catch(e){$('msg').textContent='Could not open: '+e.message}};
+$('file').onchange=()=>{$('form').replaceChildren();data=null;$('load').click()};
+$('save').onclick=async()=>{if(!data)return;try{const j=await gh(path,{method:'PUT',body:JSON.stringify({message:'Edit '+path,sha,content:b64(new TextEncoder().encode(JSON.stringify(data,null,2)))})});sha=j.content.sha;$('msg').textContent='Saved. The site updates in a few minutes.'}catch(e){$('msg').textContent='Not saved: '+e.message}};
+</script></body></html>
