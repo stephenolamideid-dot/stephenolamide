@@ -2,13 +2,14 @@
   "settings": {
     "email": "stephenolamide.id@gmail.com",
     "form_endpoint": "",
-    "hero_portrait": "https://media.base44.com/images/public/6aaa75d04f54c5cf115da112/90bb96d89_1e8b64f0-f09e-4ab4-b264-56fc75fca842_removalai_preview.png",
-    "about_photo": "https://media.base44.com/images/public/6aaa75d04f54c5cf115da112/90bb96d89_1e8b64f0-f09e-4ab4-b264-56fc75fca842_removalai_preview.png",
-    "whatsapp": "2349134094831"
+    "hero_portrait": "/assets/portrait.jpg",
+    "about_photo": "/assets/portrait.jpg",
+    "whatsapp": "2349134094831",
+    "threads": "https://www.threads.com/@stephen.bookformatting"
   },
   "hero": {
     "headline": "Would a stranger buy your book after one glance?",
-    "intro": "Find out what readers see first. I fix the pages, the cover and the Amazon listing that help them decide.",
+    "intro": "Find out what readers see first. From proofreading, design and illustration to your Amazon listing, I help you get the details right.",
     "tagline": "Proofreading · Interior design · Publishing · Amazon"
   },
   "intro": {
@@ -59,7 +60,8 @@
       ],
       "cases": [
         "devil-knows-your-name",
-        "final-guest"
+        "final-guest",
+        "doon-po-sa-amin"
       ],
       "faqs": [
         {
@@ -77,34 +79,81 @@
       ]
     },
     {
+      "id": "formatting",
+      "title": "Book Formatting",
+      "lede": "Your pages set correctly for print and phones.",
+      "what": "Your pages set correctly for print and phones.",
+      "who": "",
+      "problem": "",
+      "includes": [
+        "Print formatting",
+        "eBook formatting",
+        "Trim size, margins and page numbers",
+        "Front and back matter"
+      ],
+      "receive": "",
+      "next": "",
+      "cta": "Ask about this service",
+      "href": "/services/formatting",
+      "boundary": "",
+      "featured": false,
+      "simple": "Your pages set correctly for print and phones.",
+      "story": "",
+      "steps": [
+        "Send your text and book size.",
+        "I format the pages.",
+        "You check them.",
+        "You get print and eBook files."
+      ],
+      "scene": [
+        "The same words, two very different screens.",
+        "Imagine this",
+        "Your paperback looks fine. Then a reader opens the eBook on her phone and chapter two starts in the middle of a page.",
+        "Each format needs its own setup. I prepare both."
+      ],
+      "cases": [
+        "death-collector",
+        "devil-knows-your-name",
+        "final-guest",
+        "doon-po-sa-amin"
+      ],
+      "faqs": [
+        {
+          "question": "Is formatting the same as design?",
+          "answer": "Formatting makes pages work correctly. Interior design shapes their style."
+        },
+        {
+          "question": "Can you format an eBook?",
+          "answer": "Yes, along with the print interior if you need both."
+        }
+      ]
+    },
+    {
       "id": "design",
-      "title": "Book Interior Design & Formatting",
-      "lede": "Pages built to be read comfortably and look professional.",
+      "title": "Book Interior Design",
+      "lede": "Pages with a style that fits your story.",
       "what": "Interior design and formatting for print and eBook.",
       "who": "Authors preparing for print or eBook release, and authors with an existing book whose interior or cover no longer reflects its quality.",
       "problem": "A well-written book can still look unfinished once it is laid out. Common causes are cramped margins, chapter openings that do not match, misplaced page numbers, or an eBook that reflows badly on a phone.",
       "includes": [
-        "Print book formatting",
-        "eBook formatting",
-        "Book interior design and layout",
-        "Chapter and section styling",
-        "Page numbering",
-        "Margins and spacing",
-        "Front matter and back matter formatting"
+        "Type and page style",
+        "Chapter openers",
+        "Title and contents pages",
+        "Headings and spacing"
       ],
       "receive": "Print and eBook interior files.",
       "next": "Share your trim size, word count, and platform, and I will set out what the interior and cover work involves.",
-      "cta": "Discuss interior design",
+      "cta": "Discuss book design",
       "href": "/services/design",
       "boundary": "",
       "featured": false,
-      "simple": "We turn your typed pages into a real book.",
+      "simple": "Pages with a style that fits your story.",
       "story": "A Word file is like cloth. A designed book is the finished shirt, cut to size.",
       "steps": [
-        "You send your text and tell me the book size you want.",
-        "I show you sample pages.",
-        "You say what to change.",
-        "You get files ready to print and to read on phones."
+        "Tell me about your book.",
+        "I design sample pages.",
+        "You ask for changes.",
+        "I finish the interior."
       ],
       "example": "A long page of plain typing becomes chapters with titles, neat margins and page numbers.",
       "scene": [
@@ -117,20 +166,17 @@
         "death-collector",
         "thrive",
         "devil-knows-your-name",
-        "final-guest"
+        "final-guest",
+        "doon-po-sa-amin"
       ],
       "faqs": [
         {
-          "question": "Which book sizes can you format?",
-          "answer": "Tell me your trim size. Common ones are 5 × 8, 5.5 × 8.5 and 6 × 9 inches."
+          "question": "Will I see samples first?",
+          "answer": "Yes. You see sample pages and can ask for changes."
         },
         {
-          "question": "Do I get an eBook too?",
-          "answer": "Yes, if we include it in the agreed scope."
-        },
-        {
-          "question": "Can I ask for changes?",
-          "answer": "Yes. You review the work and can ask for reasonable adjustments."
+          "question": "Is the cover included?",
+          "answer": "Cover design is a separate service."
         }
       ]
     },
@@ -180,6 +226,98 @@
         {
           "question": "When is the spine width decided?",
           "answer": "After the interior is final, because page count sets the spine."
+        }
+      ]
+    },
+    {
+      "id": "workbook",
+      "title": "Workbook Design",
+      "lede": "Pages made to be written in and used.",
+      "what": "Pages made to be written in and used.",
+      "who": "",
+      "problem": "",
+      "includes": [
+        "Activity and writing pages",
+        "Clear page system",
+        "Journals and planners",
+        "Print-ready files"
+      ],
+      "receive": "",
+      "next": "",
+      "cta": "Ask about this service",
+      "href": "/services/workbook",
+      "boundary": "",
+      "featured": false,
+      "simple": "Pages made to be written in and used.",
+      "story": "",
+      "steps": [
+        "Send your content and page size.",
+        "I design sample pages.",
+        "You approve the style.",
+        "I build the workbook."
+      ],
+      "scene": [
+        "Rough pages, rebuilt as one workbook.",
+        "A real project: THRIVE, Book 1",
+        "K.J Clarke’s rough AI-generated pages needed to become a children’s workbook that could be bound.",
+        "All 28 pages were rebuilt in InDesign at 9 × 12 in, with one colour-coded page system."
+      ],
+      "cases": [
+        "thrive"
+      ],
+      "faqs": [
+        {
+          "question": "Can you design journals too?",
+          "answer": "Yes. Tell me the size and what people will write in it."
+        },
+        {
+          "question": "Do you write the content?",
+          "answer": "Send your content and we agree the design work from it."
+        }
+      ]
+    },
+    {
+      "id": "illustration",
+      "title": "Children’s Book Illustration",
+      "lede": "Pictures that help a child follow your story.",
+      "what": "Pictures that help a child follow your story.",
+      "who": "",
+      "problem": "",
+      "includes": [
+        "Character design",
+        "Page illustrations",
+        "Picture book layout",
+        "Print-ready files"
+      ],
+      "receive": "",
+      "next": "",
+      "cta": "Ask about this service",
+      "href": "/services/illustration",
+      "boundary": "",
+      "featured": false,
+      "simple": "Pictures that help a child follow your story.",
+      "story": "",
+      "steps": [
+        "Send your story and the child’s age group.",
+        "We agree the look of the characters.",
+        "You review the sketches.",
+        "I finish the pages."
+      ],
+      "scene": [
+        "A child reads the pictures first.",
+        "Imagine this",
+        "A mother opens your book at bedtime. Her child points at the little girl on the page and asks to see her again.",
+        "Let’s make your characters clear and the same from page to page."
+      ],
+      "cases": [],
+      "faqs": [
+        {
+          "question": "What do you need to start?",
+          "answer": "Your story, the age group and any pictures that show the style you like."
+        },
+        {
+          "question": "Will characters stay consistent?",
+          "answer": "That is part of character design. We agree the look before the full pages."
         }
       ]
     },
@@ -532,6 +670,30 @@
       "spine": "#ece7dc",
       "trim": "5.63 × 8.75 in",
       "meta": "100 pages · Paperback + eBook"
+    },
+    {
+      "id": "doon-po-sa-amin",
+      "title": "Doon Po Sa Amin",
+      "author": "Luzviminda Fernandez (Jawad) and Tooba Rashid",
+      "bg": "#1f3026",
+      "description": "Proofreading and interior formatting for a collection of 100 Tagalog poems: a 136-page draft in mixed page sizes became a 225-page, 6 × 9 in paperback.",
+      "specs": "Proofreading + formatting · 6 × 9 in · 225 pages",
+      "highlights": [
+        "Proofread Tagalog text",
+        "One 6 × 9 in trim throughout",
+        "Contents with 111 checked entries",
+        "Paperback interior"
+      ],
+      "tilt": -2,
+      "hero_image": "/assets/cases/doon-po-sa-amin-1.webp",
+      "cover_image": "/assets/cases/doon-po-sa-amin-1.webp",
+      "case_study_pdf": "/assets/cases/doon-po-sa-amin.pdf",
+      "case_study_pages": 7,
+      "published": true,
+      "ratio": 0.625,
+      "spine": "#ece7dc",
+      "trim": "6 × 9 in",
+      "meta": "225 pages · Paperback"
     }
   ],
   "about": {
@@ -594,6 +756,8 @@
       "Publication preparation (KDP / IngramSpark)",
       "Amazon listing optimization",
       "Amazon A+ Content",
+      "Workbook design",
+      "Children’s book illustration",
       "Not sure yet"
     ],
     "formats": [
@@ -617,7 +781,16 @@
       "Not sure yet"
     ]
   },
-  "testimonials": [],
+  "testimonials": [
+    {
+      "quote": "Exceptional writer and editor who always delivers on time and accurately, as I want the order, highly recommended.",
+      "name": "marshal_562, United States · 5 stars on Fiverr · Doon Po Sa Amin"
+    },
+    {
+      "quote": "Such a great translator and provides the file before time, which is so great, and yeah, I really recommend her to everyone.",
+      "name": "marshal_562, United States · 5 stars on Fiverr"
+    }
+  ],
   "faqs": [
     {
       "question": "How do I start?",
@@ -644,5 +817,106 @@
       "answer": "No. Good preparation helps readers judge your book, but it cannot promise sales."
     }
   ],
-  "covers": []
+  "covers": [],
+  "illustrations": [],
+  "gallery": [
+    {
+      "image": "/assets/work/marketing-playbook.webp",
+      "title": "The Marketing Playbook · concept cover",
+      "services": [
+        "cover"
+      ]
+    },
+    {
+      "image": "/assets/work/starting-again.webp",
+      "title": "The Art of Starting Again · concept cover",
+      "services": [
+        "cover"
+      ]
+    },
+    {
+      "image": "/assets/work/little-star-paperback.webp",
+      "title": "The Little Star That Fell Asleep · paperback",
+      "services": [
+        "cover",
+        "illustration"
+      ]
+    },
+    {
+      "image": "/assets/work/little-star-ebook.webp",
+      "title": "The Little Star That Fell Asleep · eBook",
+      "services": [
+        "cover"
+      ]
+    },
+    {
+      "image": "/assets/work/little-star-spread.webp",
+      "title": "The Little Star · inside pages",
+      "services": [
+        "illustration"
+      ]
+    },
+    {
+      "image": "/assets/work/pulse-title.webp",
+      "title": "Pulse and Refrain · title page",
+      "services": [
+        "design",
+        "formatting"
+      ]
+    },
+    {
+      "image": "/assets/work/pulse-preface.webp",
+      "title": "Pulse and Refrain · preface and opener",
+      "services": [
+        "design",
+        "formatting"
+      ]
+    },
+    {
+      "image": "/assets/work/pulse-poems.webp",
+      "title": "Pulse and Refrain · poem pages",
+      "services": [
+        "design",
+        "formatting"
+      ]
+    }
+  ],
+  "platforms": [
+    {
+      "name": "Amazon KDP",
+      "logo": ""
+    },
+    {
+      "name": "IngramSpark",
+      "logo": ""
+    },
+    {
+      "name": "Lulu",
+      "logo": ""
+    },
+    {
+      "name": "PublishDrive",
+      "logo": ""
+    },
+    {
+      "name": "Draft2Digital",
+      "logo": ""
+    },
+    {
+      "name": "Barnes & Noble Press",
+      "logo": ""
+    },
+    {
+      "name": "Apple Books",
+      "logo": ""
+    },
+    {
+      "name": "Kobo Writing Life",
+      "logo": ""
+    },
+    {
+      "name": "Google Play Books",
+      "logo": ""
+    }
+  ]
 }

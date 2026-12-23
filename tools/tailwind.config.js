@@ -3,10 +3,10 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        navy: { DEFAULT: '#101D32', deep: '#0A1423', light: '#1B2D4A' },
-        ivory: { DEFAULT: '#F3EEE3', soft: '#FAF8F2', dark: '#E7DFCB' },
-        gold: { DEFAULT: '#B79A62', light: '#D2BE8E', dark: '#8E7440' },
-        ink: { DEFAULT: '#1D2433', muted: '#6B7080' },
+        navy: { DEFAULT: '#4A161C', deep: '#2A0D11', light: '#62222A' },
+        ivory: { DEFAULT: '#F5EFE4', soft: '#FAF8F2', dark: '#E7DFCB' },
+        gold: { DEFAULT: '#C67B4E', light: '#E5B08C', dark: '#95532E' },
+        ink: { DEFAULT: '#231C1A', muted: '#756862' },
         line: '#E2DBC9',
         destructive: '#B3261E'
       },
