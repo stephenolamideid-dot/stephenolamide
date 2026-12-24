@@ -320,7 +320,9 @@ addEventListener('scroll',()=>{setHome();const b=$('#hbar');if(!b)return;const o
 (()=>{
  try{D=JSON.parse($('#site-data').textContent)}
  catch(e){$('#main').innerHTML='<div class="px-6 py-40 text-center text-ink/70">Content could not be loaded. Please email stephenolamide.id@gmail.com.</div>';return}
- addEventListener('scroll',()=>document.body.classList.toggle('down',scrollY>20),{passive:true});drawHeader();drawFooter();route(true);waBtn();
+ addEventListener('scroll',()=>document.body.classList.toggle('down',scrollY>20),{passive:true});const merge=(t,n)=>{if(Array.isArray(t)){t.splice(0,t.length,...n);return}for(const k in n){const v=n[k];if(v&&typeof v==='object'&&t[k]&&typeof t[k]==='object'&&Array.isArray(v)===Array.isArray(t[k]))merge(t[k],v);else t[k]=v}};
+const retext=()=>{const m=D.text||{},w=document.createTreeWalker(document.body,4);let n;while((n=w.nextNode())){if(/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))continue;const o=n._o??n.nodeValue,k=o.trim();if(k&&m[k]){n._o=o;const v=o.replace(k,()=>m[k]);if(n.nodeValue!==v)n.nodeValue=v}}};
+fetch('/content/site.json',{cache:'no-store'}).then(r=>r.json()).then(j=>merge(D,j)).catch(()=>{}).finally(()=>{drawHeader();drawFooter();route(true);waBtn();retext();new MutationObserver(retext).observe(document.body,{childList:true,subtree:true});document.documentElement.dataset.ready=1});
 })();
 </script>
 </body>
