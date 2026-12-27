@@ -1,5 +1,5 @@
 # Fuller articles (applied once) and pictures for the blog. Run by build.sh from tools/.
-import json,re,html,os,glob,urllib.request
+import json,re,html,os,glob
 A={
 'Editing or proofreading: which does your book need?':"""You type the last line, save the file and breathe out. Then the question arrives: does this book need an editor or a proofreader? Many authors use the two words as if they mean the same thing. They do not, and choosing the wrong one can cost you time and money.
 ## What editing does
@@ -145,18 +145,9 @@ It usually holds the copyright notice, rights statement, edition details and ISB
 Long acknowledgements often sit comfortably at the back, so the story starts sooner.
 ## Check the online sample
 Readers may preview the opening pages before buying. Flip through them as a stranger would, and remove anything that does not help the reader begin."""})
-# Free photos from unsplash.com (Unsplash License), saved once; the drawing is used if a download fails.
-PH={'proofreading':'4OPb72stApI','formatting':'wcLnkIPm-Yc','design':'z48gj4ZFbrc','cover':'EKy2OTRPXdw','workbook':'3qiuE65ky0c','illustration':'IThpmszqH7Y','publishing':'TCQCcL_rpwQ','amazon':'_ctUUa5T92I'}
-os.makedirs('../assets/blog/photos',exist_ok=True)
-for k,i in PH.items():
-    t=f'../assets/blog/photos/{k}.jpg'
-    if os.path.exists(t): continue
-    try:
-        q=urllib.request.Request(f'https://unsplash.com/photos/{i}/download?force=true&w=1200',headers={'User-Agent':'Mozilla/5.0'})
-        b=urllib.request.urlopen(q,timeout=30).read()
-        if b[:2]!=b'\xff\xd8': raise ValueError('not a picture')
-        open(t,'wb').write(b)
-    except Exception as e: print('photo',k,e)
+# Free photos (Unsplash License), shown straight from Unsplash; the drawing appears if one cannot load.
+BOOKS,DESK,NOTES,PEN='1423592707957-3b212afa6733','1727812100173-b33044cd3071','1682253406151-45237a6f7acf','1760720963053-aca574b081b8'
+PH={'proofreading':NOTES,'formatting':DESK,'design':PEN,'cover':BOOKS,'workbook':PEN,'illustration':DESK,'publishing':BOOKS,'amazon':NOTES}
 f='../content/posts.json';d=json.load(open(f,encoding='utf-8'))
 for p in d['posts']:
     p.setdefault('image','')
@@ -166,10 +157,9 @@ json.dump(d,open(f,'w',encoding='utf-8'),ensure_ascii=False,indent=2)
 exec(open('blog.py').read())
 # Own picture first, then assets/blog/<service>.jpg, then any photo in assets/blog. Never portfolio work.
 def img(p,cls):
-    found=glob.glob(f"../assets/blog/photos/{p.get('service')}.jpg") or glob.glob(f"../assets/blog/{p.get('service')}.*") or sorted(glob.glob('../assets/blog/*.*'))
-    src=p.get('image') or (found[0][2:] if found else '')
-    if not src: return f'<div class="art"></div>' if cls=='art' else ''
-    return f'<img class="{cls}" src="{html.escape(src)}" alt="" loading="lazy">'
+    sv=p.get('service') if p.get('service') in PH else 'cover'
+    src=p.get('image') or f'https://images.unsplash.com/photo-{PH[sv]}?auto=format&fit=crop&w=1200&h=750&q=70'
+    return f'<img class="{cls}" src="{html.escape(src)}" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'/assets/blog/{sv}.svg\'">'
 STYLE='<style>header{background:#EFE7D8;color:#231C1A}header h1{color:#4A161C}.grid{grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}.card:first-child{grid-column:auto}.art,.card:first-child .art{display:block;width:100%;height:auto;aspect-ratio:8/5;padding:0;object-fit:cover}.card>div{padding:18px}.card p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.card h2{font-size:24px;margin:.2em 0}.card div::after{content:"Read article →";display:block;color:#95532E;font-weight:700;margin-top:10px}.lead{width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:16px}article p{margin:0 0 1.2em}article h2{margin-top:1.6em}.toc{background:#fff;border:1px solid #E2DBC9;border-radius:12px;padding:8px 24px}.toc a{display:block;color:#95532E}</style></head>'
 by={slug(p):p for p in posts}
 for path in ['../blog/index.html']+[f'../blog/{k}/index.html' for k in by]:
